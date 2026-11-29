@@ -1,8 +1,19 @@
-Update 1.0.41
-- Ninja stars hit twice as hard: Verdict Star 180,000-220,000, Goldfang Star 124,000-164,000 - and throwing one now makes you Berserk for 2 seconds
-- Venomroot Katana and Sealed Venomroot Katana: 10% more damage (8,800-14,300)
-- Bestiary: every boss page now shows which dungeon the boss is in (The Realm for realm bosses and events)
-- Mirror Key can now be bought for 5,000 Fame at the Fame key shop
-- Crit chance from Barbed, Godslayer and Sovereign items now shows in your Crit Chance stat and item tooltips (+5%)
-- Scarlet Bonecarver: shots no longer boomerang or pierce - they fly almost twice as fast, reach a bit further (6.5 tiles) and the dagger fires 8% faster
-- Loot Crates: a SKIP button (top left) jumps straight to your prize - the prize itself doesn't change
+Update 1.0.44 - Metin Valley
+- New: Metin Valley! Step through its portal in the Nexus: a wide valley with 48 metin stones - blue, yellow, orange and purple, from easiest to hardest. Broken metins rise again 2 minutes later, and creatures pour out of them as they crack
+- New: Skill Books! Metins drop skill books - choose your path the first time you enter the valley: Might (Attack + Dexterity), Bulwark (Defense + Max HP) or Arcana (Wisdom + Max MP). The Book of Fortune is open to every path - and the rarest of all
+- Read books to level them 1 to 10, then Soul Stones (purple metins only) take them to 20. Reads can fail, and every read rests the book for 3 hours
+- Exorcism Scroll ends the rest of every book; Concentrated Reading makes your next read certain. Type /books to see your books
+- Metin drops are never boosted by loot boosts - books are meant to be rare and valuable. Books of other paths can be traded
+- Lost Halls: Marble Colossus now drops Loot Crates, fries, potions and charms like every other dungeon boss of its tier, and Marblemind Maul drops twice as often (1 in 4,500)
+- Boss loot is easier to earn: you now only need 0.1% of a boss's damage for its drops in every dungeon (it was 1% or 2%). Godforged gear still asks for 4%
+- Necromancer: skulls now mend allies by how much HP they are missing - up to +2% (plain) / 3% (Legendary) / 5% (Mythical) / 8% (Fabled) / 11% (Titan) / 14% (Astral) / 18% (Godforged) of max HP on top of the usual heal, when the blast hits an enemy
+- Skull Souls: every enemy your skull hits feeds it souls (bosses 5). 5 soul levels (100 / 300 / 600 / 1,000 / 2,000 souls), each +8% mending - see it on the skull's tooltip
+- Wizard: new Arcane Mastery - spells deal +15% damage at 85 Wisdom, rising to +40% at 135 Wisdom (on top of the usual Wisdom bonus)
+- Wizard: max Attack 60 -> 65, max Dexterity 50 -> 60 (drink potions to reach the new caps)
+- Warrior: max Dexterity 55 -> 60 (drink potions to reach the new cap)
+- Sorcerer: new Storm Mastery - scepter lightning deals 10% more damage, then another +15% at 85 Wisdom rising to +40% at 135 Wisdom (on top of the usual Wisdom bonus)
+- Gaucho: bolas now hit twice a second for half as long (e.g. 4 seconds instead of 8) - same total damage, landed before the boss dies or turns invulnerable
+- Assassin: new Venom Mastery - poisons deal more impact and poison damage by rarity: +5% Legendary, +10% Mythical, +15% Fabled, +20% Titan, +25% Astral, +35% Godforged
+- Eclipse Key can now be bought for 6,000 Fame at the Fame key shop
+- New: Hunt Contracts! Buy one with Fame at the Marketplace (25,000 / 100,000 / 400,000), double-click to arm it, and your next dungeon key turns that dungeon into a hunt: Elite / Warlord / Tyrant bosses, a forced Omen, +50% / +100% / +175% loot and a guaranteed Common / Rare / Epic Loot Crate for every hero. Raids, rifts and the arena never use it up - see the Codex for details
+- Discord perks raised: Server Booster now gives +25% Loot and +25% Fame, the KTR2 server tag +25% Loot and +25% Dismantle Shards (both still stack)
