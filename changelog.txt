@@ -1,6 +1,7 @@
-Update 1.0.45 - The new Kuter 2 client
-- Kuter 2 now runs on a brand new game engine: smoother, faster and ready for what comes next. Everything you know is still here, it just runs better
-- Fullscreen: turn on Fullscreen Mode in Options, or press Alt+Enter at any time
-- A bigger window now shows more of the world, with the HUD staying sharp on the right
-- Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept - your real heroes and items wait safely for the full launch
-- Found a bug? Open a ticket on our Discord - we fix them as they come in
+Update 1.0.46 - Performance patch
+- Much higher FPS everywhere: the Vault, Nexus and crowded dungeon boss fights now run far smoother on the new client
+- Walls, floors and decorations are drawn in a fraction of the time, so busy maps no longer drop frames
+- HUD fixes: the Idle Minion icon, tab icons, texts above the inventory, the bag and the stats panel sit in the right place again
+- Fame, gold and shard counters moved next to the minimap; the Luck Rush button now sits beside the boss bar instead of the middle of the screen
+- Empty map space is black again, like before
+- Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
