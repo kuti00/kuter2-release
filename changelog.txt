@@ -1,4 +1,5 @@
-Update 1.0.46 - Performance patch
+Update 1.0.47 - Performance patch
+- Fixed: item tooltips no longer show the item of the neighbouring slot when the HUD is scaled up
 - Much higher FPS everywhere: the Vault, Nexus and crowded dungeon boss fights now run far smoother on the new client
 - Walls, floors and decorations are drawn in a fraction of the time, so busy maps no longer drop frames
 - HUD fixes: the Idle Minion icon, tab icons, texts above the inventory, the bag and the stats panel sit in the right place again
