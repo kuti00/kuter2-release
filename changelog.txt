@@ -1,3 +1,10 @@
+Update 1.0.64
+- Enemies, bosses and their loot bags that turned invisible (but could still be hit) now come back on their own within a few seconds
+- Icons and sprites no longer look broken or have missing pixel rows when the map is scaled
+- Lasers (Heaven's Fall) are no longer cut short to a small line on the sides
+- Raid portal countdowns are no longer cut off at the edge of the screen
+- Game logs now record more detail (connection quality, what went invisible) to help us fix the rest
+
 Update 1.0.63
 - Fixed a bug where every object and your own hero turned invisible after a few dungeons (some GTX graphics cards)
 - Minimap: far-away players now move smoothly instead of standing still and jumping
