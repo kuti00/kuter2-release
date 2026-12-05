@@ -1,3 +1,4 @@
-Update 1.0.52 - Wall fix
+Update 1.0.53 - Wall and name fixes
 - Fixed: broken black blocks on walls - forests, stone walls and dungeon walls now show their tops from every camera angle
+- Fixed: cloths and dyes show their real names and descriptions (no more "Large_Pink_Maze_Cloth")
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
