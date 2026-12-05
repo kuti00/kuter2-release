@@ -1,4 +1,10 @@
-Update 1.0.48 - Inventory fixes
-- Fixed: dragged items now land in the slot you drop them on again, in your inventory, backpack and bags
-- Fixed: double-clicking items works again - open dungeon keys, use Key Fragments and other usable items with a double-click
+Update 1.0.49 - Combat, Vault and UI fixes
+- Fixed: the ground on every map was drawn too dark - the Vault is bright again
+- Fixed: weapons and Ninja stars hit bosses again after leaving and re-entering a world
+- Fixed: boss shots and the boss health panel no longer follow you into the next map
+- Fixed: Confused swaps your movement keys again
+- Fixed: the nearby players list under the inventory no longer shows walls or goes empty after a map change
+- Fixed: cloths and dyes show their pattern again in the Marketplace and your inventory
+- Tooltips are back to a normal size on big windows
+- Smoother text (Options > UI Quality, now on by default)
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
