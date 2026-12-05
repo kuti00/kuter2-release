@@ -1,4 +1,5 @@
-Update 1.0.53 - Wall and name fixes
-- Fixed: broken black blocks on walls - forests, stone walls and dungeon walls now show their tops from every camera angle
-- Fixed: cloths and dyes show their real names and descriptions (no more "Large_Pink_Maze_Cloth")
+Update 1.0.54 - Chat, potions and walls
+- Sharper chat text
+- Fixed: Shift-click on a potion in a bag opened a nearby player's menu instead of drinking it
+- Fixed: you no longer look like you stand on top of walls - walls hide whoever is behind them again
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
