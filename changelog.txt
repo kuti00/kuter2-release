@@ -1,16 +1,5 @@
-Update 1.0.57 - Empyrean and Apex+
-- New rarity: Empyrean, above Godforged. 8 items, each a 1 in 30,000 drop from the new Apex+ bosses. Bring them to the Pyrewarden at the Pyre of Stars
-- Pyre of Stars: burn spare Astral, Godforged, Starseed and Titan gear into Starfire and Ash, then kindle your Empyrean through 6 phases
-- Orbits: bind an Astral into an Empyrean to lend it part of that Astral's stats and threads. Major Stars at Phase III and VI, and the Supernova form once its Starlight bar fills
-- 3 Apex+ dungeons, a single boss room each and harder than Apex: Frostbound Workshop (The Yulefather), The Gnawing Void (Ommorath) and Heart of the Last Sun (Solarch)
-- New Apex tier in the Key Vault: Frostbell, Hollow and Dying Star keys forge from 30 fragments. Apex bosses can drop them too
-- Empyrean items are needed for their Collections sheets, and the new bosses are in the Bestiary
-- Apex+ keys can be bought from the Marketplace for 1,500,000 Fame each
-- Kuter Valley metins are far tougher: much more health and Defense, they crack every 10% and harden until you slay the creatures they let out
-- Fixed: enemies could turn invisible and unhittable after a burst of damage
-- Fixed: Autofire stopped while you dragged an item
-- Fixed: /mscale did nothing
-- Ground tiles now blend into each other (snow, ice, lava shores, Galeward sky), Brimstone Abyss has walls and Nexus shop items stand on rugs
-- Fixed: the trade window opened a player card over your items
-- Fixed: a boss walking behind a wall out of your line of sight (like the Ascended Archmage) no longer vanishes mid fight
-- Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
+Update 1.0.58 - Hotfix
+- Fixed: everything could turn invisible after a few dungeons (only a restart helped)
+- Fixed: objects and enemies wobbled in and out of walls while you walked (most visible in the Vault)
+- Fixed: Ommorath's Void Tendrils could fail to rise
+- Everything from 1.0.57: Empyrean, the Pyre of Stars and the three Apex+ dungeons, Apex+ keys in the Marketplace, tougher Kuter Valley metins
