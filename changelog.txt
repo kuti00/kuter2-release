@@ -1,6 +1,4 @@
-Update 1.0.55 - Chat, potions, walls and charms
-- Sharper chat text
-- Fixed: Shift-click on a potion in a bag opened a nearby player's menu instead of drinking it
-- Fixed: you no longer look like you stand on top of walls - walls hide whoever is behind them again
-- Fixed: the "CH" tag on charm slots is no longer hidden behind the slot's colour bar
+Update 1.0.56 - Trees and charms
+- Fixed: walls no longer cover trees and objects standing in front of them (only what is behind a wall is hidden)
+- Fixed: a Confuse Immunity charm now keeps your controls normal when a confusing shot hits you (also Weak / Quiet immunity charms)
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
