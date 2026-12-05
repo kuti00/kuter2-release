@@ -1,10 +1,10 @@
-Update 1.0.49 - Combat, Vault and UI fixes
-- Fixed: the ground on every map was drawn too dark - the Vault is bright again
-- Fixed: weapons and Ninja stars hit bosses again after leaving and re-entering a world
-- Fixed: boss shots and the boss health panel no longer follow you into the next map
-- Fixed: Confused swaps your movement keys again
-- Fixed: the nearby players list under the inventory no longer shows walls or goes empty after a map change
-- Fixed: cloths and dyes show their pattern again in the Marketplace and your inventory
-- Tooltips are back to a normal size on big windows
-- Smoother text (Options > UI Quality, now on by default)
+Update 1.0.50 - Character list, crits and UI fixes
+- Fixed: new characters now show on the character list right after you press Home (they were never lost)
+- Crits show their yellow "Crit" text right away instead of lagging behind
+- Fixed: the Quest arrow no longer points at walls
+- Fixed: the boss health panel no longer shows walls or boulders
+- Fixed: the Marketplace portal no longer shows Omens
+- Long Omen lines on portals fit their panel
+- Sharper text, and tooltips are a bit bigger
+- Player menu icons and tab icons look right again; loot banners are centered
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
