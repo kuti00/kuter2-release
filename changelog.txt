@@ -1,10 +1,6 @@
-Update 1.0.50 - Character list, crits and UI fixes
-- Fixed: new characters now show on the character list right after you press Home (they were never lost)
-- Crits show their yellow "Crit" text right away instead of lagging behind
-- Fixed: the Quest arrow no longer points at walls
-- Fixed: the boss health panel no longer shows walls or boulders
-- Fixed: the Marketplace portal no longer shows Omens
-- Long Omen lines on portals fit their panel
-- Sharper text, and tooltips are a bit bigger
-- Player menu icons and tab icons look right again; loot banners are centered
+Update 1.0.51 - Sharper text and fixes
+- Smooth, sharp text on portals, names, damage numbers, speech bubbles and chat
+- New FPS / ping display (Options > Show Statistics): small and coloured - green, orange or red
+- Fixed: the Dark of Tamir teleporters work again
+- Fixed: some dungeon walls (Velvet Palace and others) had pitch black sides
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
