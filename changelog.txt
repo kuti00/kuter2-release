@@ -1,6 +1,3 @@
-Update 1.0.51 - Sharper text and fixes
-- Smooth, sharp text on portals, names, damage numbers, speech bubbles and chat
-- New FPS / ping display (Options > Show Statistics): small and coloured - green, orange or red
-- Fixed: the Dark of Tamir teleporters work again
-- Fixed: some dungeon walls (Velvet Palace and others) had pitch black sides
+Update 1.0.52 - Wall fix
+- Fixed: broken black blocks on walls - forests, stone walls and dungeon walls now show their tops from every camera angle
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
