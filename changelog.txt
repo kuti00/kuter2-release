@@ -1,3 +1,10 @@
+Update 1.0.62
+- Kuter 2 is public again: the test phase is over
+- The character screen lists all your heroes by when you last played them
+- Item tooltips no longer pop up through open windows (Pyre, guild, Luck Rush, Options...)
+- Minimap: player dots move smoothly instead of lagging and jumping
+- Vault: NPC heads are no longer cut by the walls when you turn the camera
+
 Update 1.0.61
 - Vault: NPCs and objects no longer flicker over the wall tops while you walk
 - The character screen opens on the hero you played last and lists it first
