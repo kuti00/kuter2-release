@@ -1,3 +1,10 @@
+Update 1.0.60
+- Luck Rush now goes up to 20 stars (+10% loot each, +800% at full bloom)
+- Heart of the Last Sun: Solarch's pull no longer sends you back to the menu
+- Ommorath no longer stands still: it roams its arena and fires more
+- Umbraxis: a boss you didn't really kill no longer stays invisible (its flames and loot are back)
+- Umbraxis' Sun Orb and Moon Orb stay visible when they pass behind pillars
+
 Update 1.0.59
 - No more gambling: the Wish Machine is gone. Every aura and hat is sold in the Wardrobe (hats 300, auras 600, premium auras 1,800 Gold)
 - New Pet Shop in the Astral Archivist: every companion for a fixed price (Common 200, Rare 600, Celestial 2,000, Sovereign 4,000 Gold)
