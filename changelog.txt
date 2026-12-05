@@ -1,5 +1,8 @@
-Update 1.0.58 - Hotfix
-- Fixed: everything could turn invisible after a few dungeons (only a restart helped)
-- Fixed: objects and enemies wobbled in and out of walls while you walked (most visible in the Vault)
-- Fixed: Ommorath's Void Tendrils could fail to rise
-- Everything from 1.0.57: Empyrean, the Pyre of Stars and the three Apex+ dungeons, Apex+ keys in the Marketplace, tougher Kuter Valley metins
+Update 1.0.59
+- No more gambling: the Wish Machine is gone. Every aura and hat is sold in the Wardrobe (hats 300, auras 600, premium auras 1,800 Gold)
+- New Pet Shop in the Astral Archivist: every companion for a fixed price (Common 200, Rare 600, Celestial 2,000, Sovereign 4,000 Gold)
+- Loot Crates open instantly: double or shift click one, the prize shows in chat and goes to your Gift Chest
+- Empyrean Evergreen Band and Frostmantle now beat every Godforged item in every stat
+- Windows are wide again and open without the dark background
+- Smaller player menu (Lock / Whisper / Trade / Party / Ignore)
+- Collections: bosses sorted Easy, Medium, Hard, Extreme, then the rest; the left page no longer runs off the bottom
