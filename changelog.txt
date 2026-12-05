@@ -1,5 +1,6 @@
-Update 1.0.54 - Chat, potions and walls
+Update 1.0.55 - Chat, potions, walls and charms
 - Sharper chat text
 - Fixed: Shift-click on a potion in a bag opened a nearby player's menu instead of drinking it
 - Fixed: you no longer look like you stand on top of walls - walls hide whoever is behind them again
+- Fixed: the "CH" tag on charm slots is no longer hidden behind the slot's colour bar
 - Test phase: the server is open to Supporters and Testers while we try the new client. Progress made during the test is not kept
