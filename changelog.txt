@@ -1,3 +1,9 @@
+Update 1.0.61
+- Vault: NPCs and objects no longer flicker over the wall tops while you walk
+- The character screen opens on the hero you played last and lists it first
+- Marketplace: an expired offer only comes back when your Gift / Spoils Chest has room - before, a full chest lost the item (it now stays listed until there is room)
+- Ommorath fires at you again (his attacks were silently skipped)
+
 Update 1.0.60
 - Luck Rush now goes up to 20 stars (+10% loot each, +800% at full bloom)
 - Heart of the Last Sun: Solarch's pull no longer sends you back to the menu
