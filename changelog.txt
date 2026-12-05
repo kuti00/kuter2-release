@@ -1,3 +1,9 @@
+Update 1.0.63
+- Fixed a bug where every object and your own hero turned invisible after a few dungeons (some GTX graphics cards)
+- Minimap: far-away players now move smoothly instead of standing still and jumping
+- Party / player info at the bottom right no longer pops up through open windows
+- Type /diag in chat if something looks wrong: it writes a report and a screenshot to your game logs for us
+
 Update 1.0.62
 - Kuter 2 is public again: the test phase is over
 - The character screen lists all your heroes by when you last played them
