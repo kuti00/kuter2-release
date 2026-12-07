@@ -1,3 +1,26 @@
+Update 1.0.66
+- New: the Fry Machine (button in the Luck Rush window) - feed it fries for points, every 5,000 points is one spin of the wheel
+- New: the Gatekeeper in the Nexus - Gatekeeper Keys drop from World bosses and Kuter Valley metins and open a solo Threshold against Liminax, the Living Gate
+- Damage numbers now match what the server really deals: they no longer drift off after a rejected shot, lava or a forge fusion
+- Bosses: your damage popups use the boss's real Defense (they showed the wrong numbers on almost every boss)
+- Godforged abilities and the Empyrean Perihelion star now show their bonus damage in the popups
+- Apex+ dungeons: the big percent hits (Solarch, Ommorath, Yulefather) show the HP you really lost, after your shields and damage reduction
+- Realm Siege: when the last wall falls, the walls are rebuilt at once and the next cycle's points count while the Breach is open
+- Realm Siege: killing the Siege Colossus no longer ends the walls' loot bonuses - each one runs its full 30 minutes
+- Starlit Omen: Apex+ bosses (The Yulefather, Ommorath, Solarch) now give 4 Astral Essence (Extreme bosses 2)
+- Godforged Form: +20% damage per Godforged piece worn (was +15%)
+- Heaven's Fall: the Blighted Causeway (Lantern walk) is half as long
+- Endless Arena: special waves from wave 7 - Twin Terror (2 bosses, loot x2), Bloodless (no healing, loot x1.35), Glass Fury (60% HP, +50% damage, loot x1.25)
+- Endless Arena: after wave 25 the Apex+ bosses (The Yulefather, Ommorath, Solarch) can rise too, Empyrean drops included
+- Kuter Valley: every metin has half the health and half the Defense
+- Rising Hero: wear no Titan, Astral, Godforged or Empyrean piece and Easy / Medium dungeon bosses give you +200% loot and +50% fame
+- Marketplace: Apex+ keys (Frostbell, Hollow, Dying Star) now cost 150,000 Fame (was 1,500,000)
+- Sigil of Wrath: your damage numbers now show its +15% on bosses (it always worked, the popups left it out)
+- /lb now lists every boost (Sigil of Fortune, Collections, Legacy, Guild, Realm Blessing...) and, inside a dungeon, its Omen of Plunder / Hunt Contract bonus with the total for that dungeon
+- Solarch: a meteor's shadow is wider - hiding from the Supernova is easier
+- Ability buffs never shorten a longer one you already have (Knight shield: the 2s party Armored no longer cuts your own 4.5s Armored)
+- Legacy: new HERITAGE branch (button on the Legacy page) - Keeper's Key (extra Key Fragments), Starborn (more Astral Essence), Warden's Patience (longer Godforged Form / Supernova); outside the 100-rank cap, double price
+
 Update 1.0.65
 - Fixed the game looking darker than normal when the map scale is not 100%
 - Less lag: small packets (moving, shooting, entering a dungeon) are sent right away instead of waiting up to 0.2 s
