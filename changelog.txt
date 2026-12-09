@@ -1,3 +1,18 @@
+Update 1.0.68
+- Supernova: +25% damage per Empyrean piece (was 18%), so Empyrean now beats Godforged Form. Godforged Form also gives +25% per Empyrean piece worn (Eclipse)
+- Priest tomes: Wisdom now widens the party heal and Holy Blast to at most twice their radius. Damage still grows with Wisdom, the heal grows to at most 3x (one tome used to hit the whole dungeon)
+- Abilities: a cast right at the end of its cooldown no longer gets lost (quivers sometimes fired nothing)
+- New option: Hide ally abilities - hides other players' ability effects (heal rings, blasts)
+- Disable ally Particles now hides other players' heal sparkles (it worked the wrong way around)
+- Stellar Core is now a rare drop: 1 in 1,000 from the Apex+ bosses (loot boost still counts - it used to drop almost every kill). Starcatcher: Stellar Cores drop 25% more often
+- Apex+ keys (Frostbell, Hollow, Dying Star) now cost 250 Key Fragments to forge
+- Apex+ bosses: gear makes them grow twice as much as before, Empyrean gear now counts too (it was ignored), and past the 2 billion HP cap bosses take even less damage
+- Public Golem (Hoardroot Colossus): 3x more base HP and it grows much more with the gear of the players around it, so everyone gets to hit it before it falls
+- Daggers buffed: Legendary and Mythical +15%, Astral +12%, Godforged +15%, Maw of Ommorath +20%. Weakest Mythical daggers buffed more: Sunpiercer +40%, Moon Owl Talon +80%, Jadefang Dirk reworked up to Mythical level
+- New Empyrean gear: Hungerfang Katana (Ommorath), Wand of the Final Dawn (Solarch) and Sleighrider's Hide (The Yulefather) - Ninja, Gaucho, Priest, Sorcerer and the Rogue family now have Empyrean pieces too
+- Empyrean weapons now hit 15% harder than the best Godforged weapon of their type: Corona Blade +14%, Yulestar Longbow and Solarch's Last Light +5%
+- Tooltips: comparing an Empyrean weapon now shows its phase damage bonus
+
 Update 1.0.67
 - Eclipse: wearing Godforged and Empyrean together no longer wastes pieces - Supernova adds +20% for every Godforged piece and Godforged Form adds +18% for every Empyrean piece
 - Damage numbers: Godforged Form now counts a Godforged ability too (the popups left it out)
