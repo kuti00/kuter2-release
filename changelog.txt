@@ -1,3 +1,14 @@
+Update 1.0.67
+- Eclipse: wearing Godforged and Empyrean together no longer wastes pieces - Supernova adds +20% for every Godforged piece and Godforged Form adds +18% for every Empyrean piece
+- Damage numbers: Godforged Form now counts a Godforged ability too (the popups left it out)
+- Astral Loom: Empyrean gear can now be woven for quality (like Godforged: Q4 25% / Q3 75%, 400 Shards + 5 Essence)
+- Thalor's Hallmark buffed: +40 Attack, +40 Dexterity, +350 HP, +30 Defense, +70 Fortune (Wisdom 20, no Vitality), 2s self Invulnerable, party Armored 3s, heal 450 and a 300,000 damage holy blast that breaks armor - ability damage bonuses now count. Sealed version buffed too
+- Damage numbers: HP lost to Bleeding, the Godforged Form burn and HP-cost prefixes now shows as purple numbers on your hero (the HP bar used to drop with no number)
+- Sigil of Wrath: the +15% to bosses now really applies to weapon shots (only abilities got it before)
+- Apex bosses: past the 2 billion HP cap, more players and gear now make the boss take less damage instead of nothing (big Godforged groups no longer melt them)
+- The Yulefather's Nutcracker shield now turns away weapon shots too, and your damage numbers show it
+- Key Vault: the Hall of Judgement Key can be stored
+
 Update 1.0.66
 - New: the Fry Machine (button in the Luck Rush window) - feed it fries for points, every 5,000 points is one spin of the wheel
 - New: the Gatekeeper in the Nexus - Gatekeeper Keys drop from World bosses and Kuter Valley metins and open a solo Threshold against Liminax, the Living Gate
