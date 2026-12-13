@@ -1,3 +1,21 @@
+Update 1.0.69
+- Empyrean weapon orbits: every filled orbit now adds +5% damage (times the echo, so up to +18% at Twin Suns) - they used to lend only threads
+- Empyrean ring orbits: the same Astral ring can now be bound twice (there are only two Astral rings, so the third orbit could never be filled)
+- Empyrean ring: now has Astral Greed too - 15% chance of Astral Essence when you land the killing blow on a quest
+- Armoire: a skin you buy is now put on right away (it used to wait for the Select button)
+- Crucible: smelting gives more Astral Essence - Titan 50% for 3 (was 33% for 2), Astral always 10 (was 70% for 6), Starseed always 6, Godforged 15 (was 8)
+- Crucible: shows how much Astral Essence a smelt gives; Empyrean pieces can no longer be put in
+- Forge Day: now really doubles the Astral Essence (x2.5 at the last milestone) - it used to double only the chances
+- Endless Arena: Apex+ waves grow a flat +15% each instead of stacking 10% (wave 35 x4.0 instead of x6.7)
+- Endless Arena: Malzareth joins the Apex+ bosses after wave 25
+- Collections: two new ranks - Mythic (90 points, +7% damage, +21% loot) and Legend (115 points, +8% damage, +24% loot and the new Starhunt aura)
+- Kuter Valley: metins have 20% less health; the creatures they let out hit twice as hard and move faster
+- Kuter Valley: every broken metin gives fame (blue 40-60 up to purple 500-650), up to 40,000 a day
+- Battle Pass Season 2 - Season of Stones: Kuter Valley rewards (random skill books, Exorcism Scrolls, Concentrated Reading, Soul Stones, a Book of Fortune at premium stage 30), two new auras (Metin Dust and Stonebound) and the Metin Warden Gaucho skin
+- Battle Pass quests: the companion quests are replaced by metin quests (5 a day, 40 and 5 purple a week)
+- Realm Siege: the walls now fall in order (Outer Wall 100, Gatehouse 150, Inner Keep 250, Throne Hall 300 points) and only Hard (+1) and Extreme (+2) bosses count; supplies can push each wall 25 / 50 / 75 / 100 points
+- Guild: any member can now donate fame to the guild treasury (Shrine tab, +1k / +10k / +50k)
+
 Update 1.0.68
 - Supernova: +25% damage per Empyrean piece (was 18%), so Empyrean now beats Godforged Form. Godforged Form also gives +25% per Empyrean piece worn (Eclipse)
 - Priest tomes: Wisdom now widens the party heal and Holy Blast to at most twice their radius. Damage still grows with Wisdom, the heal grows to at most 3x (one tome used to hit the whole dungeon)
