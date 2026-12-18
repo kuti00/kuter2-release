@@ -1,3 +1,15 @@
+Update 1.0.70
+- Damage you take: the numbers over your hero now come straight from the server, so they are always exactly the HP you lost (before, your client guessed them: wrong with shields, bombs, lava and shots the server had already dropped)
+- Damage you take: several hits landing together are now one readable number, like -1600 (4 hits); damage soaked by a shield shows in blue
+- Collections: Mythic is now +10% damage, +30% loot and Double Hunt 20% of the time; Legend is +15% damage, +45% loot, Double Hunt 30% of the time and an extra Key Fragment from every boss
+- Collections: your damage numbers on bosses now count the Mythic and Legend bonus
+- Warlord's Bloodiron reworked up to Titan level: 620 HP, 340 MP, 84 Attack, 72 Defense, 62 Vitality, 50 Dexterity, 26 Wisdom
+- Key Vault: the Hall of Judgement Key can be dismantled for 15 Key Fragments
+- Christmas: Christmas Gifts drop from bosses, the Frostpeaks with Santa Claus and his 9-item set, and the Winter Village Nexus
+- Endless Arena: new modes (Endless, Veteran, Cursed, War) and a weekly wave board
+- Arena Board in the Nexus: two more leaderboards - most playtime this week (AFK and safe places do not count) and most Public Golems hosted of all time
+- Fry Machine: better prizes
+
 Update 1.0.69
 - Empyrean weapon orbits: every filled orbit now adds +5% damage (times the echo, so up to +18% at Twin Suns) - they used to lend only threads
 - Empyrean ring orbits: the same Astral ring can now be bound twice (there are only two Astral rings, so the third orbit could never be filled)
