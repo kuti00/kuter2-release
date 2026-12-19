@@ -1,3 +1,14 @@
+Update 1.0.71
+- New: the Starlit Garden, through the south door of your Vault. Dungeon bosses drop seeds, seeds grow for 2 to 4 hours (offline too), and Fennel the Gardener buys the harvest for Petals
+- Starlit Garden: spend Petals on Fries, Arena Tickets, Bloom Nectar (+20% loot boost for 30 minutes), more plots and decorations for your garden
+- Starlit Garden: collect all 24 plants for the Flower Crown hat, the Everbloom aura and your own Starlit Grove
+- Endless Arena: keys you win now go straight to your Key Vault while it has room
+- Endless Arena: meet the Quartermaster - when the next wave rises (or you leave or fall), the Legendary and better loot still in your bags is sent to the gift chests in your Vault
+- Realm Siege: Apex and Apex+ bosses now give 4 siege points; the Inner Keep needs 225 and the Throne Hall 275
+- Christmas: bosses leave a Christmas Gift 20% of the time
+- Molten Caldera and Brimstone Abyss: bosses open their side dungeons more than three times as often (10%)
+- Malzareth: drops Frostbell, Hollow, Dying Star and Hall of Judgement Keys
+
 Update 1.0.70
 - Damage you take: the numbers over your hero now come straight from the server, so they are always exactly the HP you lost (before, your client guessed them: wrong with shields, bombs, lava and shots the server had already dropped)
 - Damage you take: several hits landing together are now one readable number, like -1600 (4 hits); damage soaked by a shield shows in blue
