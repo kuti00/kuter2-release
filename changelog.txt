@@ -1,3 +1,8 @@
+Update 1.0.72
+- New: Death Replay - when your hero falls, the death screen plays back the last 5 seconds. Click it to watch big: pause, slow motion, and a red mark for every hit you took
+- Death Replay: Save GIF puts the clip in Pictures/Kuter 2, ready to share
+- Death Replay: can be turned off in Options (Death replay)
+
 Update 1.0.71
 - New: the Starlit Garden, through the south door of your Vault. Dungeon bosses drop seeds, seeds grow for 2 to 4 hours (offline too), and Fennel the Gardener buys the harvest for Petals
 - Starlit Garden: spend Petals on Fries, Arena Tickets, Bloom Nectar (+20% loot boost for 30 minutes), more plots and decorations for your garden
