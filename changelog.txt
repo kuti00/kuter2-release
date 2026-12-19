@@ -1,3 +1,8 @@
+Update 1.0.73
+- Death Replay: much sharper and smoother picture (up to 1280x720, 20 pictures a second), and saved GIFs keep the right shape
+- Endless Arena: the Quartermaster no longer sends common blue charms and plain gear to your gift chests, only keys, crates, relics and Legendary or better loot
+- Vault: chests show their item preview only when you stand at them or point at them, and the previews of bags lying side by side no longer cover each other
+
 Update 1.0.72
 - New: Death Replay - when your hero falls, the death screen plays back the last 5 seconds. Click it to watch big: pause, slow motion, and a red mark for every hit you took
 - Death Replay: Save GIF puts the clip in Pictures/Kuter 2, ready to share
