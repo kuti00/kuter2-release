@@ -1,3 +1,8 @@
+Update 1.0.74
+- Christmas: +200% loot boost for everyone until December 26, 19:30 UTC (type /lb to see it)
+- Ninja: the Venomroot Katana's cuts now pierce, so they no longer stop at the first enemy they touch
+- Molten Caldera and Brimstone Abyss: bosses now open their side dungeons 35% of the time (was 10%)
+
 Update 1.0.73
 - Death Replay: much sharper and smoother picture (up to 1280x720, 20 pictures a second), and saved GIFs keep the right shape
 - Endless Arena: the Quartermaster no longer sends common blue charms and plain gear to your gift chests, only keys, crates, relics and Legendary or better loot
